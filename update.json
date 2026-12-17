@@ -1,0 +1,6 @@
+{
+  "version": "1.1.6",
+  "url": "https://github.com/BangNguyen959/shopee-video-auto-post/releases/download/v1.1.6/ShopeeVideoAutoPost-Setup-v1.1.6.exe",
+  "sha256": "a4edb76c128451491ede04f1bc5d01f94ca37a06af2c941ef8a4e3285faf6524",
+  "notes": "Bản 1.1.6: tự động cập nhật qua GitHub + đa độ phân giải thật (mọi điện thoại Android, script tìm nút theo UI dump của đúng máy). Giữ nguyên mirror panel, giao diện Sáng/Tối 3 gam, cài đè giữ settings/ket-qua-day."
+}
