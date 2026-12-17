@@ -1,6 +1,1 @@
-{
-  "version": "1.1.6",
-  "url": "https://github.com/BangNguyen959/shopee-video-auto-post/releases/download/v1.1.6/ShopeeVideoAutoPost-Setup-v1.1.6.exe",
-  "sha256": "a4edb76c128451491ede04f1bc5d01f94ca37a06af2c941ef8a4e3285faf6524",
-  "notes": "Bản 1.1.6: tự động cập nhật qua GitHub + đa độ phân giải thật (mọi điện thoại Android, script tìm nút theo UI dump của đúng máy). Giữ nguyên mirror panel, giao diện Sáng/Tối 3 gam, cài đè giữ settings/ket-qua-day."
-}
+{"notes":"Bản 1.1.7 (dựng lại sau rà soát): tự nhận diện điện thoại khác (máy đích vắng mặt + đúng 1 máy sẵn sàng thì tự chuyển và lưu settings.json; nhiều máy hiện danh sách chọn; unauthorized/offline hướng dẫn mở khóa + Cho phép RSA), bố cục Cài đặt co giãn ngang+dọc không chồng chéo ở cửa sổ hẹp/thấp, mirror khi đang đăng hoãn chuyển nhất quán và mirror lần đầu tự lưu máy đích, script riêng đồng bộ loại kết nối/địa chỉ và che địa chỉ mạng trong log. Giữ tự cập nhật GitHub, đa độ phân giải, mirror panel, theme Sáng/Tối 3 gam, cài đè giữ settings/ket-qua-day.","sha256":"c9a7a99755375b7ca91109b432399e9cda6c3085cac0b114a618d13de4bf21db","url":"https://github.com/BangNguyen959/shopee-video-auto-post/releases/download/v1.1.7/ShopeeVideoAutoPost-Setup-v1.1.7.exe","version":"1.1.7"}
